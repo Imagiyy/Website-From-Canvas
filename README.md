@@ -95,3 +95,4 @@ Open-source under the **MIT License**.
 
 - **Live Web App:** [website-from-canvas.vercel.app](https://website-from-canvas.vercel.app)
 - **Issues & Feedback:** [GitHub Issues](https://github.com/Imagiyy/Website-From-Canvas/issues)
+- **Direct Contact:** [zuwiabrar@gmail.com](mailto:zuwiabrar@gmail.com)
